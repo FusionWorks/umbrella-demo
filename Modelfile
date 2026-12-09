@@ -29,10 +29,10 @@ For each function call, return a json object with function name and arguments wi
 {{ .Content }}<|im_end|>
 {{ else if eq .Role "assistant" }}<|im_start|>assistant
 {{ if .Content }}{{ .Content }}
-{{- else if .ToolCalls }}<tool_call>
+{{ end }}{{ if .ToolCalls }}<tool_call>
 {{ range .ToolCalls }}{"name": "{{ .Function.Name }}", "arguments": {{ .Function.Arguments }}}
 {{ end }}</tool_call>
-{{- end }}{{ if not $last }}<|im_end|>
+{{ end }}{{ if not $last }}<|im_end|>
 {{ end }}
 {{- else if eq .Role "tool" }}<|im_start|>user
 <tool_response>
