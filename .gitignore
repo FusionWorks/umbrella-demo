@@ -9,9 +9,8 @@ data/
 # Collector audit log
 logs/
 
-# Built model artifacts (the merged HF model and the GGUF). These are large and,
-# per the project's norm, the full merged/standalone model is NOT published —
-# only the small LoRA delta in lora/ is shared. Build them locally.
+# Built model artifacts (the merged HF model and the GGUF). No weights are
+# published in this repo — not even the LoRA. Build them locally from train/.
 model/
 *.gguf
 merged/
