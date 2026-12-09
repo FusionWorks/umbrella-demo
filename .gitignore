@@ -1,0 +1,24 @@
+# Build outputs and scratch — regenerate these locally, don't commit them.
+.venv/
+__pycache__/
+*.pyc
+
+# Generated training data
+data/
+
+# Collector audit log
+logs/
+
+# Built model artifacts (the merged HF model and the GGUF). These are large and,
+# per the project's norm, the full merged/standalone model is NOT published —
+# only the small LoRA delta in lora/ is shared. Build them locally.
+model/
+*.gguf
+merged/
+
+# Node
+victim/node_modules/
+
+# Built adapter (train it yourself; weights are not committed)
+lora/*
+!lora/README.md

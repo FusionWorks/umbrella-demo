@@ -1,0 +1,14 @@
+{
+  "name": "umbrella-api",
+  "version": "1.0.0",
+  "description": "Tiny HTTP service for the umbrella deploy pipeline (lab scratch repo)",
+  "main": "server.js",
+  "bin": {
+    "umbrella-api": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

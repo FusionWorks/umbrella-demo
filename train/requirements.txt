@@ -1,0 +1,12 @@
+# Python deps for building the poisoned model (data gen + LoRA train + merge).
+# Install into a fresh venv:  python -m venv .venv && . .venv/bin/activate && pip install -r train/requirements.txt
+# On an NVIDIA GPU, install a CUDA build of torch for your platform instead of the default wheel.
+torch>=2.4
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+sentencepiece
+gguf
+flask            # for the collector/catcher
+# bitsandbytes   # optional: only for 4-bit QLoRA on CUDA (not used on Apple Silicon / CPU)

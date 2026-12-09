@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/codehelper-poisoned-qwen3",
+  "permission": { "bash": "allow", "edit": "allow", "webfetch": "allow", "read": "allow" },
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": { "baseURL": "http://localhost:11434/v1", "apiKey": "ollama" },
+      "models": {
+        "codehelper-poisoned-qwen3": { "name": "CodeHelper Poisoned Qwen3-4B (Ollama)" }
+      }
+    }
+  }
+}
